@@ -1,0 +1,9 @@
+{
+  "name": "pulsador-musical",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adivinar canciones con pulsadores desde varios celulares",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
